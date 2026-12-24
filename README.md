@@ -2,7 +2,7 @@
 
 A small Windows desktop app that saves a video or its audio from a link, built on [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
-![YouTube Downloader main window](docs/screenshot.png)
+![Checking a video, choosing a resolution, then switching to MP3](docs/demo.gif)
 
 ## Features
 

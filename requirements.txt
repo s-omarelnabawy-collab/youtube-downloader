@@ -1,2 +1,2 @@
-yt-dlp[default]
+yt-dlp[default]>=2026.12.12
 imageio-ffmpeg
